@@ -53,6 +53,25 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <body>
+        {/* Google Tag Manager — contêiner do cliente (GTM-5SKT637K), gerido pelo
+            gestor (José) no painel do GTM. O código só carrega o container; as tags
+            (Pixel da Meta, GA4, conversões) entram/saem no painel, sem tocar no site. */}
+        <Script id="gtm-base" strategy="afterInteractive">
+          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5SKT637K');`}
+        </Script>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-5SKT637K"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+            title="Google Tag Manager"
+          />
+        </noscript>
         {/* Adobe Fonts (Typekit). React 19 eleva esses <link> para o <head>
             automaticamente — sem <head> manual, que quebra a hidratação no App Router. */}
         <link rel="preconnect" href="https://use.typekit.net" crossOrigin="anonymous" />
