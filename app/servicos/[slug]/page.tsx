@@ -131,8 +131,8 @@ export default async function ServicoPage({
           position={img.heroPos ?? "center 22%"}
           size="2560 × 1440 px"
         />
-        <div aria-hidden className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/50 to-transparent" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+        <div aria-hidden className="absolute inset-x-0 top-0 z-10 h-40 bg-gradient-to-b from-black/50 to-transparent" />
+        <div aria-hidden className="absolute inset-0 z-10 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
         <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pb-14 lg:px-8 lg:pb-12 3xl:pb-28">
           <Kicker tone="on-ink">Serviços · Micropigmentação</Kicker>
           <h1
@@ -226,7 +226,8 @@ export default async function ServicoPage({
         </div>
       </section>
 
-      {/* 6 · RESULTADOS */}
+      {/* 6 · RESULTADOS (omitida quando content.hideResults) */}
+      {!content.hideResults && (
       <section aria-labelledby="result-heading" className="overflow-hidden bg-ink py-24 lg:py-32" data-comment-id="servico.resultado" data-comment-label="Serviço · Resultado">
         <div className="mx-auto max-w-[1280px] px-6 lg:px-8">
           <div className="max-w-[640px]">
@@ -251,6 +252,7 @@ export default async function ServicoPage({
           </div>
         </div>
       </section>
+      )}
 
       {/* 7 · PROVA (opcional) */}
       {proof && (

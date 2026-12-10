@@ -53,6 +53,8 @@ export type ServiceContent = {
   ctaHeading: string;
   /** Alinhamento do bloco do CTA final (default "center"; "right" p/ sair de cima do rosto). */
   ctaAlign?: "center" | "right";
+  /** Omite a dobra "Resultados" (antes/depois) nesta página. */
+  hideResults?: boolean;
   images?: ServiceImages;
 };
 
@@ -233,8 +235,6 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
         "/images/servicos/olhos/result-2b.webp",
         "/images/servicos/olhos/result-3b.webp",
       ],
-      cta: "/images/servicos/olhos/cta-4.webp",
-      ctaPos: "40% 42%",
     },
   },
   capilar: {
@@ -317,6 +317,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     description:
       "Exossomos: tratamento regenerativo exclusivo da Lu Make Up para a saúde e o volume das sobrancelhas. Por avaliação personalizada.",
     h1: "Exossomos: tratamento regenerativo",
+    h1Break: ["Exossomos:", "tratamento regenerativo"],
     essence: "Volume e desenho em um gesto.",
     diferenciaisHeading: "O que age na raiz, não no disfarce",
     diferenciais: [
@@ -348,8 +349,6 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
         "/images/servicos/exobrow/result-5.webp",
         "/images/servicos/exobrow/result-6.webp",
       ],
-      cta: "/images/servicos/exobrow/cta.webp",
-      ctaPos: "center 25%",
     },
   },
   paramedica: {
@@ -513,6 +512,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaHeading: "Um olhar mais aberto",
   },
   "tintura-de-sobrancelhas": {
+    hideResults: true,
     title: "Tintura de Sobrancelhas em São Paulo | Lu Make Up",
     description:
       "Tintura de sobrancelhas: cor personalizada que intensifica e uniformiza o desenho, com naturalidade. Técnica da Lu Make Up, por avaliação.",
@@ -564,6 +564,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaHeading: "Devolver viço aos seus lábios",
   },
   "limpeza-de-pele-glow": {
+    hideResults: true,
     title: "Limpeza de Pele em São Paulo | Lu Make Up",
     description:
       "Limpeza de Pele Glow: protocolo completo de renovação que desobstrui, equilibra e ilumina a pele. Técnica da Lu Make Up, por avaliação.",
@@ -589,6 +590,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaHeading: "A sua pele, revelada",
   },
   "depilacao-facial-com-linha": {
+    hideResults: true,
     title: "Depilação Facial em São Paulo | Lu Make Up",
     description:
       "Depilação facial com linha: remoção precisa e delicada dos pelos do rosto, sem química, ideal para peles sensíveis. Técnica da Lu Make Up, por avaliação.",

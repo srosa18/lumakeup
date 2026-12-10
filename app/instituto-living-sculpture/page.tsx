@@ -47,7 +47,7 @@ export default function InstitutoLivingSculpture() {
             priority
           />
           <SizeTag size="2560 × 1440 px" className="bottom-3 right-3" />
-          <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+          <div aria-hidden className="absolute inset-0 z-10 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
           <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pb-14 lg:px-8 lg:pb-12 3xl:pb-28">
             <Kicker tone="on-ink">Instituto Living Sculpture</Kicker>
             <h1

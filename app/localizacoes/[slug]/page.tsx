@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Cta } from "@/components/ui/Cta";
 import { Kicker } from "@/components/ui/Kicker";
 import { SizeTag } from "@/components/ui/SizeTag";
+import { ImageSlot } from "@/components/ui/ImageSlot";
 import { SITE } from "@/lib/site";
 import { UNITS, getUnit, HORARIO, CENTRAL_PHONE_DISPLAY, type UnitAddress } from "@/lib/units";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
@@ -18,6 +19,11 @@ const UNIT_PHOTOS: Record<string, string[]> = {
     "/images/a-casa/espaco-4.webp",
     "/images/a-casa/espaco-5.webp",
   ],
+};
+
+/** Unidades sem acervo real que recebem campos vazios de upload (provador). */
+const UNIT_UPLOAD_SLOTS: Record<string, number> = {
+  "rio-de-janeiro": 3,
 };
 
 export function generateStaticParams() {
@@ -105,6 +111,27 @@ export default async function UnidadePage({
                   <Image src={src} alt={`Clínica Lu Make Up ${unit.city} · ambiente ${i + 1}`} fill sizes="(min-width:1024px) 500px, 50vw" className="object-cover" />
                   <SizeTag size="1200 × 900 px" />
                 </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Fotos (upload) · unidades sem acervo real ainda (ex.: RJ, 3 campos) */}
+      {photos.length === 0 && (UNIT_UPLOAD_SLOTS[slug] ?? 0) > 0 && (
+        <section aria-label={`Ambientes · ${unit.city}`} className="bg-ink pb-6" data-comment-id="unidade.ambientes" data-comment-label="Unidade · Ambientes">
+          <div className="mx-auto max-w-[1100px] px-6 lg:px-8">
+            <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:gap-6">
+              {Array.from({ length: UNIT_UPLOAD_SLOTS[slug] }).map((_, i) => (
+                <ImageSlot
+                  key={i}
+                  alt={`Clínica Lu Make Up ${unit.city} · ambiente ${i + 1}`}
+                  art={`Foto do ambiente ${i + 1} da unidade ${unit.city} (a enviar)`}
+                  ratio="4 / 3"
+                  tone="ink"
+                  sizes="(min-width:1024px) 340px, 45vw"
+                  size="1200 × 900 px"
+                />
               ))}
             </div>
           </div>

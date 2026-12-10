@@ -21,7 +21,7 @@ const CELEBS: { slug: string; name: string }[] = [
   { slug: "sabrina-sato", name: "Sabrina Sato" },
   { slug: "debora-secco", name: "Débora Secco" },
   { slug: "paola-oliveira", name: "Paola Oliveira" },
-  { slug: "thais-araujo", name: "Thaís Araújo" },
+  { slug: "thais-araujo", name: "Taís Araújo" },
   { slug: "flavia-alessandra", name: "Flávia Alessandra" },
   { slug: "izabel-goulart", name: "Izabel Goulart" },
   { slug: "silvia-poppovic", name: "Silvia Poppovic" },

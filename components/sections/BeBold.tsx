@@ -173,6 +173,7 @@ export function BeBold() {
   const [active, setActive] = useState<number | null>(null); // nada visível até hover/foco
   const [selectedM, setSelectedM] = useState<number | null>(null); // mobile: card selecionado (persiste até tocar outro pin)
   const rootRef = useRef<HTMLElement | null>(null);
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null); // ponte de hover pin→card
   const activePin = active === null ? null : PINS.find((p) => p.n === active) ?? null;
 
   useEffect(() => {
@@ -272,10 +273,17 @@ export function BeBold() {
               onFocus={() => setActive(p.n)}
               onBlur={() => setActive(null)}
               onPointerEnter={(e) => {
-                if (e.pointerType === "mouse") setActive(p.n);
+                if (e.pointerType === "mouse") {
+                  if (closeTimer.current) clearTimeout(closeTimer.current);
+                  setActive(p.n);
+                }
               }}
               onPointerLeave={(e) => {
-                if (e.pointerType === "mouse") setActive(null);
+                // atraso curto: dá tempo de mover o mouse do pin até o card (sem fechar).
+                if (e.pointerType === "mouse") {
+                  if (closeTimer.current) clearTimeout(closeTimer.current);
+                  closeTimer.current = setTimeout(() => setActive(null), 160);
+                }
               }}
               className={[
                 "group absolute z-30 grid h-5 w-5 -translate-x-1/2 -translate-y-1/2 place-items-center border transition-colors duration-200 md:h-7 md:w-7",
@@ -309,7 +317,16 @@ export function BeBold() {
           aria-live="polite"
         >
           {activePin && (
-            <div key={activePin.n} className="bebold-fade">
+            <div
+              key={activePin.n}
+              className="bebold-fade pointer-events-auto"
+              onPointerEnter={() => {
+                if (closeTimer.current) clearTimeout(closeTimer.current);
+              }}
+              onPointerLeave={(e) => {
+                if (e.pointerType === "mouse") setActive(null);
+              }}
+            >
               <CardBody pin={activePin} />
             </div>
           )}
