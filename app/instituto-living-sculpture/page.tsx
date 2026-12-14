@@ -95,7 +95,7 @@ export default function InstitutoLivingSculpture() {
             </div>
             <div className="relative order-1 min-h-[440px] lg:order-2 lg:min-h-[640px]">
               <Image
-                src="/images/a-casa/fundadora.webp"
+                src="/images/instituto/origem.webp"
                 alt="Lu Rodrigues · fundadora da Lu Make Up e do Instituto Living Sculpture"
                 fill
                 sizes="(min-width:1024px) 640px, 100vw"
@@ -160,7 +160,7 @@ export default function InstitutoLivingSculpture() {
           <div className="mx-auto grid max-w-[1280px] lg:grid-cols-2">
             <div className="relative min-h-[420px] lg:min-h-[600px]">
               <Image
-                src="/images/a-casa/pigmentos.webp"
+                src="/images/instituto/paramedicos.webp"
                 alt="Os pigmentos próprios da Lu Make Up · livres de metais pesados"
                 fill
                 sizes="(min-width:1024px) 640px, 100vw"
