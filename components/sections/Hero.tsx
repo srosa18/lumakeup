@@ -36,7 +36,7 @@ export function Hero() {
         className="object-cover object-[50%_0%] md:hidden"
       />
       <Image
-        src="/images/hero.png"
+        src="/images/hero.webp"
         alt="Retrato editorial de duas mulheres com pele natural, em fundo escuro"
         fill
         priority
