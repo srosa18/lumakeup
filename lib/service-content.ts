@@ -381,6 +381,8 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     // O card do índice /servicos permanece (página separada).
     images: {
       card: "/images/servicos/paramedica/card.webp",
+      hero: "/images/servicos/paramedica/hero.webp",
+      diferenciais: "/images/servicos/paramedica/diferenciais.webp",
     },
   },
   "reconstrucao-labial": {
@@ -411,7 +413,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaHeading: "Devolver a definição",
     images: {
       hero: "/images/servicos/reconstrucao-labial/hero.webp",
-      card: "/images/servicos/reconstrucao-labial/card-4.webp",
+      card: "/images/servicos/reconstrucao-labial/card.webp",
       band: "/images/servicos/reconstrucao-labial/band.webp",
       bandPos: "center 55%",
       diferenciais: "/images/servicos/reconstrucao-labial/diferenciais.webp",
@@ -452,6 +454,8 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     // O card do índice /servicos permanece (página separada).
     images: {
       card: "/images/servicos/reconstrucao-de-areola/card.webp",
+      hero: "/images/servicos/reconstrucao-de-areola/hero.webp",
+      diferenciais: "/images/servicos/reconstrucao-de-areola/diferenciais.webp",
     },
   },
 
@@ -484,6 +488,16 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Comece pela sua sobrancelha",
+    images: {
+      card: "/images/servicos/brow-lamination/card.webp",
+      hero: "/images/servicos/brow-lamination/hero.webp",
+      diferenciais: "/images/servicos/brow-lamination/diferenciais.webp",
+      results: [
+        "/images/servicos/brow-lamination/result-1.webp",
+        "/images/servicos/brow-lamination/result-2.webp",
+        "/images/servicos/brow-lamination/result-3.webp",
+      ],
+    },
   },
   "lash-lifting": {
     title: "Lash Lifting em São Paulo | Lu Make Up",
@@ -510,6 +524,16 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Um olhar mais aberto",
+    images: {
+      card: "/images/servicos/lash-lifting/card.webp",
+      hero: "/images/servicos/lash-lifting/hero.webp",
+      diferenciais: "/images/servicos/lash-lifting/diferenciais.webp",
+      results: [
+        "/images/servicos/lash-lifting/result-1.webp",
+        "/images/servicos/lash-lifting/result-2.webp",
+        "/images/servicos/lash-lifting/result-3.webp",
+      ],
+    },
   },
   "tintura-de-sobrancelhas": {
     hideResults: true,
@@ -536,6 +560,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Um realce sutil no olhar",
+    images: {
+      card: "/images/servicos/tintura-de-sobrancelhas/card.webp",
+      hero: "/images/servicos/tintura-de-sobrancelhas/hero.webp",
+      diferenciais: "/images/servicos/tintura-de-sobrancelhas/diferenciais.webp",
+    },
   },
   "hidratacao-labial": {
     title: "Hidratação Labial (Dermapen) em São Paulo | Lu Make Up",
@@ -562,6 +591,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Devolver viço aos seus lábios",
+    images: {
+      card: "/images/servicos/hidratacao-labial/card.webp",
+      hero: "/images/servicos/hidratacao-labial/hero.webp",
+      diferenciais: "/images/servicos/hidratacao-labial/diferenciais.webp",
+    },
   },
   "limpeza-de-pele-glow": {
     hideResults: true,
@@ -588,6 +622,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "A sua pele, revelada",
+    images: {
+      card: "/images/servicos/limpeza-de-pele-glow/card.webp",
+      hero: "/images/servicos/limpeza-de-pele-glow/hero.webp",
+      diferenciais: "/images/servicos/limpeza-de-pele-glow/diferenciais.webp",
+    },
   },
   "depilacao-facial-com-linha": {
     hideResults: true,
@@ -614,6 +653,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Um contorno limpo e natural",
+    images: {
+      card: "/images/servicos/depilacao-facial-com-linha/card.webp",
+      hero: "/images/servicos/depilacao-facial-com-linha/hero.webp",
+      diferenciais: "/images/servicos/depilacao-facial-com-linha/diferenciais.webp",
+    },
   },
 
   // ——————————————————————————————————————————————————————————————
@@ -645,6 +689,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Pare de se esconder",
+    images: {
+      card: "/images/servicos/camuflagem-de-cicatrizes-e-estrias/card.webp",
+      hero: "/images/servicos/camuflagem-de-cicatrizes-e-estrias/hero.webp",
+      diferenciais: "/images/servicos/camuflagem-de-cicatrizes-e-estrias/diferenciais.webp",
+    },
   },
   "camuflagem-de-manchas": {
     title: "Camuflagem de Manchas (hipopigmentação) em São Paulo | Lu Make Up",
@@ -670,6 +719,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Chega de disfarçar",
+    images: {
+      card: "/images/servicos/camuflagem-de-manchas/card.webp",
+      hero: "/images/servicos/camuflagem-de-manchas/hero.webp",
+      diferenciais: "/images/servicos/camuflagem-de-manchas/diferenciais.webp",
+    },
   },
   "despigmentacao-a-laser": {
     title: "Despigmentação a Laser em São Paulo | Lu Make Up",
@@ -696,6 +750,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Recomeçar o seu desenho",
+    images: {
+      card: "/images/servicos/despigmentacao-a-laser/card.webp",
+      hero: "/images/servicos/despigmentacao-a-laser/hero.webp",
+      diferenciais: "/images/servicos/despigmentacao-a-laser/diferenciais.webp",
+    },
   },
 };
 
