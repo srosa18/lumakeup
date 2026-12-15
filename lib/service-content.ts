@@ -28,6 +28,8 @@ export type ServiceImages = {
   results?: string[];
   cta?: string;
   ctaPos?: string;
+  /** ponto focal do hero abaixo de lg (celular/tablet). */
+  heroPosSm?: string;
   /** imagem do card no índice /servicos (fallback: results[0] → hero). */
   card?: string;
   /** object-position do card (padrão "center"). */
@@ -148,7 +150,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
         "/images/servicos/sobrancelhas/result-3.webp",
       ],
       cta: "/images/servicos/sobrancelhas/cta.webp",
-      ctaPos: "center 25%",
+      ctaPos: "center 58%",
     },
   },
 
@@ -181,6 +183,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaAlign: "right",
     images: {
       hero: "/images/servicos/labios/hero.webp",
+      heroPosSm: "91% 50%",
       card: "/images/servicos/labios/card-2.webp",
       heroPos: "70% 62%",
       band: "/images/servicos/labios/band.webp",
@@ -224,6 +227,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaAlign: "right",
     images: {
       hero: "/images/servicos/olhos/hero.webp",
+      heroPosSm: "82% 50%",
       card: "/images/servicos/olhos/card-5.webp",
       heroPos: "center 32%",
       band: "/images/servicos/olhos/band-3.webp",
@@ -264,6 +268,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaHeading: "Densidade, com naturalidade",
     images: {
       hero: "/images/servicos/capilar/hero-4.webp",
+      heroPosSm: "76% 50%",
       card: "/images/servicos/capilar/card-3.webp",
       heroPos: "center 42%",
       band: "/images/servicos/capilar/band-2.webp",
@@ -306,6 +311,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaHeading: "Voltar a se ver pronta",
     images: {
       hero: "/images/servicos/alopecia/hero-7.webp",
+      heroPosSm: "87% 50%",
       heroPos: "center 42%",
       diferenciais: "/images/servicos/alopecia/diferenciais-2.webp",
       diferenciaisPos: "65% 30%",
@@ -344,6 +350,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaHeading: "Sobrancelhas com vida",
     images: {
       hero: "/images/servicos/exobrow/hero.webp",
+      heroPosSm: "60% 50%",
       card: "/images/servicos/exobrow/card-2.webp",
       band: "/images/servicos/exobrow/band.webp",
       bandPos: "center 45%",
@@ -384,6 +391,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     images: {
       card: "/images/servicos/paramedica/card.webp",
       hero: "/images/servicos/paramedica/hero.webp",
+      heroPosSm: "91% 50%",
       diferenciais: "/images/servicos/paramedica/diferenciais.webp",
       results: [
         "/images/servicos/paramedica/result-1.webp",
@@ -420,6 +428,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ctaHeading: "Devolver a definição",
     images: {
       hero: "/images/servicos/reconstrucao-labial/hero.webp",
+      heroPosSm: "57% 50%",
       card: "/images/servicos/reconstrucao-labial/card.webp",
       band: "/images/servicos/reconstrucao-labial/band.webp",
       bandPos: "center 55%",
@@ -430,8 +439,6 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
         "/images/servicos/reconstrucao-labial/result-2.webp",
         "/images/servicos/reconstrucao-labial/result-3.webp",
       ],
-      cta: "/images/servicos/reconstrucao-labial/cta.webp",
-      ctaPos: "center 25%",
     },
   },
   "reconstrucao-de-areola": {
@@ -505,6 +512,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     images: {
       card: "/images/servicos/brow-lamination/card.webp",
       hero: "/images/servicos/brow-lamination/hero.webp",
+      heroPosSm: "82% 50%",
       diferenciais: "/images/servicos/brow-lamination/diferenciais.webp",
       results: [
         "/images/servicos/brow-lamination/result-1.webp",
@@ -541,6 +549,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     images: {
       card: "/images/servicos/lash-lifting/card.webp",
       hero: "/images/servicos/lash-lifting/hero.webp",
+      heroPosSm: "38% 50%",
       diferenciais: "/images/servicos/lash-lifting/diferenciais.webp",
       results: [
         "/images/servicos/lash-lifting/result-1.webp",
@@ -577,6 +586,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     images: {
       card: "/images/servicos/tintura-de-sobrancelhas/card.webp",
       hero: "/images/servicos/tintura-de-sobrancelhas/hero.webp",
+      heroPosSm: "91% 50%",
       diferenciais: "/images/servicos/tintura-de-sobrancelhas/diferenciais.webp",
     },
   },
@@ -608,6 +618,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     images: {
       card: "/images/servicos/hidratacao-labial/card.webp",
       hero: "/images/servicos/hidratacao-labial/hero.webp",
+      heroPosSm: "87% 50%",
       diferenciais: "/images/servicos/hidratacao-labial/diferenciais.webp",
       results: [
         "/images/servicos/hidratacao-labial/result-1.webp",
@@ -644,6 +655,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     images: {
       card: "/images/servicos/limpeza-de-pele-glow/card.webp",
       hero: "/images/servicos/limpeza-de-pele-glow/hero.webp",
+      heroPosSm: "43% 50%",
       diferenciais: "/images/servicos/limpeza-de-pele-glow/diferenciais.webp",
     },
   },
@@ -711,6 +723,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     images: {
       card: "/images/servicos/camuflagem-de-cicatrizes-e-estrias/card.webp",
       hero: "/images/servicos/camuflagem-de-cicatrizes-e-estrias/hero.webp",
+      heroPosSm: "62% 50%",
       diferenciais: "/images/servicos/camuflagem-de-cicatrizes-e-estrias/diferenciais.webp",
       results: [
         "/images/servicos/camuflagem-de-cicatrizes-e-estrias/result-1.webp",
@@ -746,6 +759,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     images: {
       card: "/images/servicos/camuflagem-de-manchas/card.webp",
       hero: "/images/servicos/camuflagem-de-manchas/hero.webp",
+      heroPosSm: "65% 50%",
       diferenciais: "/images/servicos/camuflagem-de-manchas/diferenciais.webp",
       results: [
         "/images/servicos/camuflagem-de-manchas/result-1.webp",
@@ -782,6 +796,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     images: {
       card: "/images/servicos/despigmentacao-a-laser/card.webp",
       hero: "/images/servicos/despigmentacao-a-laser/hero.webp",
+      heroPosSm: "79% 50%",
       diferenciais: "/images/servicos/despigmentacao-a-laser/diferenciais.webp",
       results: [
         "/images/servicos/despigmentacao-a-laser/result-1.webp",

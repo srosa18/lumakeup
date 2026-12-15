@@ -26,7 +26,10 @@ import { buildWhatsAppLink } from "@/lib/whatsapp";
  * Fundo CLARO → data-section-theme="light" (TopBar inverte p/ preto).
  */
 const PORTRAIT_SRC = "/images/everbrow/retrato.webp";
-const PORTRAIT_POS = "42% 32%"; // desktop: centra o OLHO esquerdo na janela (x<50 traz o olho ao centro; y afina a altura). Verificado em 2560 e 1536.
+const PORTRAIT_POS = "50% 30%";
+// Foto real da cliente (ever.jpg, 16:9, rosto de frente). Leve zoom ancorado no topo p/ o par
+// olhos + sobrancelhas cair no centro da janela vazada do card.
+const PORTRAIT_ZOOM = { transform: "scale(1.1)", transformOrigin: "31% 0%" } as const;
 const CARD_DROP = "3vh"; // desce o card p/ a janela cair no olhar sem cortar (afinável)
 
 export function Everbrow() {
@@ -105,7 +108,7 @@ export function Everbrow() {
           fill
           sizes="100vw"
           className="hidden object-cover md:block"
-          style={{ objectPosition: PORTRAIT_POS }}
+          style={{ objectPosition: PORTRAIT_POS, ...PORTRAIT_ZOOM }}
         />
         <SizeTag size="2560 × 1440 px" />
 

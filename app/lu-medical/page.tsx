@@ -92,7 +92,7 @@ export default function LuMedical() {
               <article className="bg-ink outline outline-1 outline-line-subtle">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
-                    src="/images/everbrow/retrato.webp"
+                    src="/images/lu-medical/everbrow.webp"
                     alt="EverBrow · transplante de sobrancelhas"
                     fill
                     sizes="(min-width:768px) 640px, 100vw"

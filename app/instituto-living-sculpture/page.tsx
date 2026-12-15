@@ -42,8 +42,7 @@ export default function InstitutoLivingSculpture() {
             alt="Instituto Living Sculpture · o trabalho reparador da Lu Make Up"
             fill
             sizes="100vw"
-            className="object-cover"
-            style={{ objectPosition: "center 25%" }}
+            className="object-cover [object-position:85%_50%] lg:[object-position:center_25%]"
             priority
           />
           <SizeTag size="2560 × 1440 px" className="bottom-3 right-3" />
@@ -96,7 +95,7 @@ export default function InstitutoLivingSculpture() {
                 </p>
               </div>
             </div>
-            <div className="relative order-1 min-h-[440px] lg:order-2 lg:min-h-[640px]">
+            <div className="relative order-1 aspect-[4/5] w-full sm:mx-auto sm:max-w-[620px] lg:mx-0 lg:aspect-auto lg:max-w-none lg:order-2 lg:min-h-[640px]">
               <Image
                 src="/images/instituto/origem.webp"
                 alt="Lu Rodrigues · fundadora da Lu Make Up e do Instituto Living Sculpture"
@@ -161,7 +160,7 @@ export default function InstitutoLivingSculpture() {
       <div data-comment-id="instituto.pigmentos" data-comment-label="Instituto Living Sculpture · Pigmentos">
         <section aria-labelledby="pig-heading" data-section-theme="light" className="overflow-hidden bg-bone">
           <div className="mx-auto grid max-w-[1280px] lg:grid-cols-2">
-            <div className="relative min-h-[420px] lg:min-h-[600px]">
+            <div className="relative aspect-[4/5] w-full sm:mx-auto sm:max-w-[620px] lg:mx-0 lg:aspect-auto lg:max-w-none lg:min-h-[600px]">
               <Image
                 src="/images/instituto/paramedicos.webp"
                 alt="Os pigmentos próprios da Lu Make Up · livres de metais pesados"

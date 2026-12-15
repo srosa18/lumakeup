@@ -86,7 +86,7 @@ export default function ACasa() {
       <div data-comment-id="a-casa.fundadora" data-comment-label="A Casa · Fundadora">
         <section id="lu-rodrigues" aria-labelledby="fundadora-heading" className="overflow-hidden bg-ink scroll-mt-20">
           <div className="mx-auto grid max-w-[1280px] lg:grid-cols-2">
-            <div className="relative min-h-[460px] lg:min-h-[680px]">
+            <div className="relative aspect-[4/5] w-full sm:mx-auto sm:max-w-[620px] lg:mx-0 lg:aspect-auto lg:max-w-none lg:min-h-[680px]">
               <Image
                 src="/images/a-casa/fundadora.webp"
                 alt="Retrato de Lu Rodrigues, fundadora da Lu Make Up"
@@ -183,7 +183,7 @@ export default function ACasa() {
                 </p>
               </div>
             </div>
-            <div className="relative order-1 min-h-[420px] lg:order-2 lg:min-h-[620px]">
+            <div className="relative order-1 aspect-[4/5] w-full sm:mx-auto sm:max-w-[620px] lg:mx-0 lg:aspect-auto lg:max-w-none lg:order-2 lg:min-h-[620px]">
               <Image
                 src="/images/a-casa/pigmentos.webp"
                 alt="Detalhe do trabalho de micropigmentação · colorimetria e pigmentos próprios"
@@ -213,36 +213,20 @@ export default function ACasa() {
                 trata cada atendimento como um ritual. Abaixo, os nossos espaços.
               </p>
             </div>
-            <div className="mt-14 space-y-4 lg:space-y-6">
-              {/* Ambiente 1 = a lounge do jardim de inverno (foto LANDSCAPE): exibida
-                  em banner panorâmico p/ mostrar o espaço inteiro (sofá + muro verde +
-                  pergolado), não só a faixa de samambaia que um tile retrato recortava. */}
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-stone/10 lg:aspect-[16/9]">
-                <Image
-                  src="/images/a-casa/espaco-1.webp"
-                  alt="Clínicas Lu Make Up · ambiente 1"
-                  fill
-                  sizes="(min-width:1024px) 1200px, 100vw"
-                  className="object-cover"
-                  style={{ objectPosition: "center 62%" }}
-                />
-                <SizeTag size="1600 × 1200 px" />
-              </div>
-              {/* Ambientes 2–6 (retrato) */}
-              <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5 lg:gap-6">
-                {[2, 3, 4, 5, 6].map((n) => (
-                  <div key={n} className="relative aspect-[3/4] overflow-hidden bg-stone/10">
-                    <Image
-                      src={`/images/a-casa/espaco-${n}.webp`}
-                      alt={`Clínicas Lu Make Up · ambiente ${n}`}
-                      fill
-                      sizes="(min-width:1024px) 220px, 50vw"
-                      className="object-cover"
-                    />
-                    <SizeTag size="900 × 1200 px" />
-                  </div>
-                ))}
-              </div>
+            {/* 6 ambientes, todos em retrato 3:4 (proporção exata dos arquivos da cliente: sem corte) */}
+            <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:gap-6">
+              {[1, 2, 3, 4, 5, 6].map((n) => (
+                <div key={n} className="relative aspect-[3/4] overflow-hidden bg-stone/10">
+                  <Image
+                    src={`/images/a-casa/espaco-${n}.webp`}
+                    alt={`Clínicas Lu Make Up · ambiente ${n}`}
+                    fill
+                    sizes="(min-width:1024px) 400px, 50vw"
+                    className="object-cover"
+                  />
+                  <SizeTag size="900 × 1200 px" />
+                </div>
+              ))}
             </div>
           </div>
         </section>

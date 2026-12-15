@@ -36,6 +36,7 @@ const PRODUCTS: Product[] = [
   { slug: "olhos", label: "Olhos", image: "/images/carrossel/olhos.webp", alt: "Detalhe do olhar · micropigmentação de olhos e delineado", rotation: 0.26 },
   { slug: "capilar", label: "Capilar", image: "/images/carrossel/capilar.webp", alt: "Retrato com micropigmentação capilar", rotation: 1.73 },
   { slug: "exobrow", label: "Exossomos: tratamento regenerativo", image: "/images/carrossel/exobrow.webp", alt: "Detalhe do olhar após tratamento regenerativo com exossomos", rotation: 3.21 },
+  { slug: "camuflagem-de-manchas", label: "Pele", image: "/images/carrossel/pele.webp", alt: "Detalhe de pele em procedimento de camuflagem de manchas", rotation: 4.68 },
 ];
 
 const ARC_AMP = 0.5; // profundidade do arco (fração da largura do card)

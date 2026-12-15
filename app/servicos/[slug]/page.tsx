@@ -47,19 +47,31 @@ function MediaFill({
   art,
   src,
   position = "center",
+  positionSm,
   size,
+  className = "",
 }: {
   alt: string;
   art: string;
   src?: string;
   position?: string;
+  /** ponto focal abaixo de lg (celular/tablet), onde a foto horizontal é recortada em pé */
+  positionSm?: string;
+  className?: string;
   /** tamanho ideal da foto (ex.: "2560 × 1440 px") — exibido no canto do placeholder */
   size?: string;
 }) {
   if (src) {
     return (
       <>
-        <Image src={src} alt={alt} fill sizes="100vw" className="object-cover" style={{ objectPosition: position }} />
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          sizes="100vw"
+          className={`object-cover [object-position:var(--pos-sm)] lg:[object-position:var(--pos)] ${className}`}
+          style={{ ["--pos" as string]: position, ["--pos-sm" as string]: positionSm ?? position }}
+        />
         <SizeTag size={size} className="bottom-3 right-3" />
       </>
     );
@@ -129,6 +141,7 @@ export default async function ServicoPage({
           alt={`${content.h1} · Lu Make Up`}
           art={`HERO full-bleed de ${content.h1}: retrato editorial, fundo escuro, pele real · foto real a entrar`}
           position={img.heroPos ?? "center 22%"}
+          positionSm={img.heroPosSm}
           size="2560 × 1440 px"
         />
         <div aria-hidden className="absolute inset-x-0 top-0 z-10 h-40 bg-gradient-to-b from-black/50 to-transparent" />
@@ -199,7 +212,7 @@ export default async function ServicoPage({
       {/* 5 · DIFERENCIAIS · 2 colunas com imagem */}
       <section aria-labelledby="dif-heading" data-section-theme="light" className="overflow-hidden bg-bone" data-comment-id="servico.diferenciais" data-comment-label="Serviço · Diferenciais">
         <div className="mx-auto grid max-w-[1280px] lg:grid-cols-2">
-          <div className="relative min-h-[460px] lg:min-h-[680px]">
+          <div className="relative aspect-[4/5] w-full sm:mx-auto sm:max-w-[620px] lg:mx-0 lg:aspect-auto lg:max-w-none lg:min-h-[680px]">
             <MediaFill
               src={img.diferenciais}
               alt={`Retrato editorial · ${content.h1}`}

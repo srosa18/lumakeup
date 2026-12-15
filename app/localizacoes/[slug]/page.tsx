@@ -10,21 +10,24 @@ import { SITE } from "@/lib/site";
 import { UNITS, getUnit, HORARIO, CENTRAL_PHONE_DISPLAY, type UnitAddress } from "@/lib/units";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 
-/** Fotos por unidade (só SP tem acervo real por ora). */
-const UNIT_PHOTOS: Record<string, string[]> = {
+/** Fotos por unidade, na proporção original de cada arquivo da cliente (sem corte). */
+type UnitPhoto = { src: string; w: number; h: number };
+const UNIT_PHOTOS: Record<string, UnitPhoto[]> = {
   "sao-paulo": [
-    "/images/a-casa/espaco-1.webp",
-    "/images/a-casa/espaco-2.webp",
-    "/images/a-casa/espaco-3.webp",
-    "/images/a-casa/espaco-4.webp",
-    "/images/a-casa/espaco-5.webp",
+    { src: "/images/a-casa/espaco-1.webp", w: 3, h: 4 },
+    { src: "/images/a-casa/espaco-2.webp", w: 3, h: 4 },
+    { src: "/images/a-casa/espaco-3.webp", w: 3, h: 4 },
+    { src: "/images/a-casa/espaco-4.webp", w: 3, h: 4 },
+  ],
+  "rio-de-janeiro": [
+    { src: "/images/localizacoes/rj-1.webp", w: 1365, h: 2048 },
+    { src: "/images/localizacoes/rj-2.webp", w: 2048, h: 1365 },
+    { src: "/images/localizacoes/rj-3.webp", w: 2048, h: 1365 },
   ],
 };
 
 /** Unidades sem acervo real que recebem campos vazios de upload (provador). */
-const UNIT_UPLOAD_SLOTS: Record<string, number> = {
-  "rio-de-janeiro": 3,
-};
+const UNIT_UPLOAD_SLOTS: Record<string, number> = {};
 
 export function generateStaticParams() {
   return UNITS.map((u) => ({ slug: u.slug }));
@@ -105,21 +108,17 @@ export default async function UnidadePage({
       {photos.length > 0 && (
         <section aria-label={`Ambientes · ${unit.city}`} className="bg-ink pb-6" data-comment-id="unidade.ambientes" data-comment-label="Unidade · Ambientes">
           <div className="mx-auto max-w-[1100px] px-6 lg:px-8">
-            <div className="space-y-4 lg:space-y-6">
-              {/* Ambiente 1 (landscape): banner panorâmico mostrando a lounge inteira */}
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-stone/10 lg:aspect-[16/9]">
-                <Image src={photos[0]} alt={`Clínica Lu Make Up ${unit.city} · ambiente 1`} fill sizes="(min-width:1024px) 1100px, 100vw" className="object-cover" style={{ objectPosition: "center 62%" }} />
-                <SizeTag size="1600 × 1200 px" />
-              </div>
-              {/* Ambientes 2+ (retrato) */}
-              <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:gap-6">
-                {photos.slice(1, 5).map((src, i) => (
-                  <div key={src} className="relative aspect-[3/4] overflow-hidden bg-stone/10">
-                    <Image src={src} alt={`Clínica Lu Make Up ${unit.city} · ambiente ${i + 2}`} fill sizes="(min-width:1024px) 250px, 50vw" className="object-cover" />
-                    <SizeTag size="900 × 1200 px" />
-                  </div>
-                ))}
-              </div>
+            {/* Linha justificada: cada foto na sua proporção original, todas com a mesma altura (sem corte) */}
+            <div className="flex flex-col gap-4 sm:flex-row lg:gap-6">
+              {photos.map((p, i) => (
+                <div
+                  key={p.src}
+                  className="relative overflow-hidden bg-stone/10 sm:flex-[var(--r)_1_0%]"
+                  style={{ aspectRatio: `${p.w} / ${p.h}`, ["--r" as string]: p.w / p.h }}
+                >
+                  <Image src={p.src} alt={`Clínica Lu Make Up ${unit.city} · ambiente ${i + 1}`} fill sizes="(min-width:640px) 40vw, 100vw" className="object-cover" />
+                </div>
+              ))}
             </div>
           </div>
         </section>
