@@ -1,0 +1,11 @@
+Lu Make Up - site em HTML compilado (estatico)
+Gerado do codigo-fonte no commit 8e1c793 (branch main).
+
+COMO PUBLICAR
+1. Envie TODO o conteudo desta pasta para a raiz publica do dominio (ex.: public_html).
+2. Inclua o arquivo oculto .htaccess (redirects 301 do site antigo + pagina 404). Requer Apache com mod_rewrite.
+   Em Nginx, os redirects do .htaccess precisam ser recriados na configuracao do servidor.
+3. Nao precisa de Node, PHP nem banco de dados.
+
+As paginas ficam em pasta/index.html (ex.: /servicos/labios/).
+Para gerar de novo a partir do codigo: npm ci && npm run build:static (saida na pasta out/).
