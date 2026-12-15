@@ -143,9 +143,9 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       diferenciais: "/images/servicos/sobrancelhas/diferenciais.webp",
       diferenciaisPos: "center 25%",
       results: [
-        "/images/servicos/sobrancelhas/result-4.webp",
-        "/images/servicos/sobrancelhas/result-5.webp",
-        "/images/servicos/sobrancelhas/result-6.webp",
+        "/images/servicos/sobrancelhas/result-1.webp",
+        "/images/servicos/sobrancelhas/result-2.webp",
+        "/images/servicos/sobrancelhas/result-3.webp",
       ],
       cta: "/images/servicos/sobrancelhas/cta.webp",
       ctaPos: "center 25%",
@@ -232,8 +232,8 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       diferenciaisPos: "center 30%",
       results: [
         "/images/servicos/olhos/result-1.webp",
-        "/images/servicos/olhos/result-2b.webp",
-        "/images/servicos/olhos/result-3b.webp",
+        "/images/servicos/olhos/result-2.webp",
+        "/images/servicos/olhos/result-3.webp",
       ],
     },
   },
@@ -310,6 +310,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       diferenciais: "/images/servicos/alopecia/diferenciais-2.webp",
       diferenciaisPos: "65% 30%",
       card: "/images/servicos/alopecia/card-6.webp",
+      results: [
+        "/images/servicos/alopecia/result-1.webp",
+        "/images/servicos/alopecia/result-2.webp",
+        "/images/servicos/alopecia/result-3.webp",
+      ],
     },
   },
   exobrow: {
@@ -345,9 +350,9 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       diferenciais: "/images/servicos/exobrow/diferenciais-2.webp",
       diferenciaisPos: "center 30%",
       results: [
-        "/images/servicos/exobrow/result-4.webp",
-        "/images/servicos/exobrow/result-5.webp",
-        "/images/servicos/exobrow/result-6.webp",
+        "/images/servicos/exobrow/result-1.webp",
+        "/images/servicos/exobrow/result-2.webp",
+        "/images/servicos/exobrow/result-3.webp",
       ],
     },
   },
@@ -376,13 +381,15 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Um cuidado que reconstrói",
-    // Página SEM imagens por decisão do cliente (assunto sensível): todos os
-    // slots renderizam o placeholder "Imagem · a definir" até as fotos chegarem.
-    // O card do índice /servicos permanece (página separada).
     images: {
       card: "/images/servicos/paramedica/card.webp",
       hero: "/images/servicos/paramedica/hero.webp",
       diferenciais: "/images/servicos/paramedica/diferenciais.webp",
+      results: [
+        "/images/servicos/paramedica/result-1.webp",
+        "/images/servicos/paramedica/result-2.webp",
+        "/images/servicos/paramedica/result-3.webp",
+      ],
     },
   },
   "reconstrucao-labial": {
@@ -418,6 +425,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       bandPos: "center 55%",
       diferenciais: "/images/servicos/reconstrucao-labial/diferenciais.webp",
       diferenciaisPos: "center 25%",
+      results: [
+        "/images/servicos/reconstrucao-labial/result-1.webp",
+        "/images/servicos/reconstrucao-labial/result-2.webp",
+        "/images/servicos/reconstrucao-labial/result-3.webp",
+      ],
       cta: "/images/servicos/reconstrucao-labial/cta.webp",
       ctaPos: "center 25%",
     },
@@ -449,13 +461,15 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       FAQ_AGENDAMENTO,
     ],
     ctaHeading: "Um cuidado que acolhe você",
-    // Página SEM imagens por decisão do cliente (assunto sensível): todos os
-    // slots renderizam o placeholder "Imagem · a definir" até as fotos chegarem.
-    // O card do índice /servicos permanece (página separada).
     images: {
       card: "/images/servicos/reconstrucao-de-areola/card.webp",
       hero: "/images/servicos/reconstrucao-de-areola/hero.webp",
       diferenciais: "/images/servicos/reconstrucao-de-areola/diferenciais.webp",
+      results: [
+        "/images/servicos/reconstrucao-de-areola/result-1.webp",
+        "/images/servicos/reconstrucao-de-areola/result-2.webp",
+        "/images/servicos/reconstrucao-de-areola/result-3.webp",
+      ],
     },
   },
 
@@ -536,7 +550,6 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     },
   },
   "tintura-de-sobrancelhas": {
-    hideResults: true,
     title: "Tintura de Sobrancelhas em São Paulo | Lu Make Up",
     description:
       "Tintura de sobrancelhas: cor personalizada que intensifica e uniformiza o desenho, com naturalidade. Técnica da Lu Make Up, por avaliação.",
@@ -564,6 +577,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       card: "/images/servicos/tintura-de-sobrancelhas/card.webp",
       hero: "/images/servicos/tintura-de-sobrancelhas/hero.webp",
       diferenciais: "/images/servicos/tintura-de-sobrancelhas/diferenciais.webp",
+      results: ["/images/servicos/tintura-de-sobrancelhas/result-1.webp"],
     },
   },
   "hidratacao-labial": {
@@ -595,6 +609,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       card: "/images/servicos/hidratacao-labial/card.webp",
       hero: "/images/servicos/hidratacao-labial/hero.webp",
       diferenciais: "/images/servicos/hidratacao-labial/diferenciais.webp",
+      results: [
+        "/images/servicos/hidratacao-labial/result-1.webp",
+        "/images/servicos/hidratacao-labial/result-2.webp",
+        "/images/servicos/hidratacao-labial/result-3.webp",
+      ],
     },
   },
   "limpeza-de-pele-glow": {
@@ -693,6 +712,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       card: "/images/servicos/camuflagem-de-cicatrizes-e-estrias/card.webp",
       hero: "/images/servicos/camuflagem-de-cicatrizes-e-estrias/hero.webp",
       diferenciais: "/images/servicos/camuflagem-de-cicatrizes-e-estrias/diferenciais.webp",
+      results: [
+        "/images/servicos/camuflagem-de-cicatrizes-e-estrias/result-1.webp",
+        "/images/servicos/camuflagem-de-cicatrizes-e-estrias/result-2.webp",
+        "/images/servicos/camuflagem-de-cicatrizes-e-estrias/result-3.webp",
+      ],
     },
   },
   "camuflagem-de-manchas": {
@@ -723,6 +747,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       card: "/images/servicos/camuflagem-de-manchas/card.webp",
       hero: "/images/servicos/camuflagem-de-manchas/hero.webp",
       diferenciais: "/images/servicos/camuflagem-de-manchas/diferenciais.webp",
+      results: [
+        "/images/servicos/camuflagem-de-manchas/result-1.webp",
+        "/images/servicos/camuflagem-de-manchas/result-2.webp",
+        "/images/servicos/camuflagem-de-manchas/result-3.webp",
+      ],
     },
   },
   "despigmentacao-a-laser": {
@@ -754,6 +783,11 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       card: "/images/servicos/despigmentacao-a-laser/card.webp",
       hero: "/images/servicos/despigmentacao-a-laser/hero.webp",
       diferenciais: "/images/servicos/despigmentacao-a-laser/diferenciais.webp",
+      results: [
+        "/images/servicos/despigmentacao-a-laser/result-1.webp",
+        "/images/servicos/despigmentacao-a-laser/result-2.webp",
+        "/images/servicos/despigmentacao-a-laser/result-3.webp",
+      ],
     },
   },
 };
