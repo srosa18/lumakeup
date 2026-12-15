@@ -21,12 +21,26 @@ const PAGE_REDIRECTS: [string, string][] = [
   ["/blog", "/diario"],
 ];
 
+/**
+ * STATIC_EXPORT=1 (npm run build:static) gera o site em HTML estático na pasta
+ * `out/`, para hospedagem comum (Apache/cPanel, sem Node). Nesse modo não há
+ * otimizador de imagens nem redirects do Next: os 301 vão no `.htaccess` gerado
+ * por scripts/static-htaccess.cjs.
+ */
+const STATIC = process.env.STATIC_EXPORT === "1";
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  ...(STATIC ? { output: "export" as const, trailingSlash: true } : {}),
   images: {
     formats: ["image/avif", "image/webp"],
+    unoptimized: STATIC,
   },
-  async redirects() {
+  ...(STATIC ? {} : { redirects }),
+};
+
+async function redirects() {
+  {
     const pages = PAGE_REDIRECTS.map(([source, destination]) => ({
       source,
       destination,
@@ -38,7 +52,7 @@ const nextConfig: NextConfig = {
       permanent: true,
     }));
     return [...pages, ...posts];
-  },
-};
+  }
+}
 
 export default nextConfig;

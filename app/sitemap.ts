@@ -8,6 +8,8 @@ import { UNITS } from "@/lib/units";
  * Sitemap (§8). Home + serviços + A Casa + Diário (índice + posts) + políticas.
  * Conforme P2 avançar (instituto, lu-medical, localizações, contato), incluir aqui.
  */
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   return [
