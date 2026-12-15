@@ -26,7 +26,7 @@ import { buildWhatsAppLink } from "@/lib/whatsapp";
  * Fundo CLARO → data-section-theme="light" (TopBar inverte p/ preto).
  */
 const PORTRAIT_SRC = "/images/everbrow/retrato.webp";
-const PORTRAIT_POS = "center 20%"; // desktop: % menor = rosto mais p/ baixo (afinável)
+const PORTRAIT_POS = "42% 32%"; // desktop: centra o OLHO esquerdo na janela (x<50 traz o olho ao centro; y afina a altura). Verificado em 2560 e 1536.
 const CARD_DROP = "3vh"; // desce o card p/ a janela cair no olhar sem cortar (afinável)
 
 export function Everbrow() {

@@ -105,13 +105,21 @@ export default async function UnidadePage({
       {photos.length > 0 && (
         <section aria-label={`Ambientes · ${unit.city}`} className="bg-ink pb-6" data-comment-id="unidade.ambientes" data-comment-label="Unidade · Ambientes">
           <div className="mx-auto max-w-[1100px] px-6 lg:px-8">
-            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-6">
-              {photos.slice(0, 4).map((src, i) => (
-                <div key={src} className={`relative overflow-hidden bg-stone/10 ${i === 0 ? "col-span-2 aspect-[4/3] lg:col-span-2 lg:row-span-2 lg:aspect-auto" : "aspect-[3/4]"}`}>
-                  <Image src={src} alt={`Clínica Lu Make Up ${unit.city} · ambiente ${i + 1}`} fill sizes="(min-width:1024px) 500px, 50vw" className="object-cover" />
-                  <SizeTag size="1200 × 900 px" />
-                </div>
-              ))}
+            <div className="space-y-4 lg:space-y-6">
+              {/* Ambiente 1 (landscape): banner panorâmico mostrando a lounge inteira */}
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-stone/10 lg:aspect-[16/9]">
+                <Image src={photos[0]} alt={`Clínica Lu Make Up ${unit.city} · ambiente 1`} fill sizes="(min-width:1024px) 1100px, 100vw" className="object-cover" style={{ objectPosition: "center 62%" }} />
+                <SizeTag size="1600 × 1200 px" />
+              </div>
+              {/* Ambientes 2+ (retrato) */}
+              <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:gap-6">
+                {photos.slice(1, 5).map((src, i) => (
+                  <div key={src} className="relative aspect-[3/4] overflow-hidden bg-stone/10">
+                    <Image src={src} alt={`Clínica Lu Make Up ${unit.city} · ambiente ${i + 2}`} fill sizes="(min-width:1024px) 250px, 50vw" className="object-cover" />
+                    <SizeTag size="900 × 1200 px" />
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </section>

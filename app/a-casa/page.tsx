@@ -213,22 +213,36 @@ export default function ACasa() {
                 trata cada atendimento como um ritual. Abaixo, os nossos espaços.
               </p>
             </div>
-            <div className="mt-14 grid grid-cols-2 gap-4 lg:grid-cols-3 lg:gap-6">
-              {[1, 2, 3, 4, 5, 6].map((n) => (
-                <div
-                  key={n}
-                  className={`relative overflow-hidden bg-stone/10 ${n === 1 ? "col-span-2 aspect-[4/3] lg:row-span-2 lg:aspect-[3/4]" : "aspect-[3/4]"}`}
-                >
-                  <Image
-                    src={`/images/a-casa/espaco-${n}.webp`}
-                    alt={`Clínicas Lu Make Up · ambiente ${n}`}
-                    fill
-                    sizes="(min-width:1024px) 400px, 50vw"
-                    className="object-cover"
-                  />
-                  <SizeTag size={n === 1 ? "1600 × 1200 px" : "900 × 1200 px"} />
-                </div>
-              ))}
+            <div className="mt-14 space-y-4 lg:space-y-6">
+              {/* Ambiente 1 = a lounge do jardim de inverno (foto LANDSCAPE): exibida
+                  em banner panorâmico p/ mostrar o espaço inteiro (sofá + muro verde +
+                  pergolado), não só a faixa de samambaia que um tile retrato recortava. */}
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-stone/10 lg:aspect-[16/9]">
+                <Image
+                  src="/images/a-casa/espaco-1.webp"
+                  alt="Clínicas Lu Make Up · ambiente 1"
+                  fill
+                  sizes="(min-width:1024px) 1200px, 100vw"
+                  className="object-cover"
+                  style={{ objectPosition: "center 62%" }}
+                />
+                <SizeTag size="1600 × 1200 px" />
+              </div>
+              {/* Ambientes 2–6 (retrato) */}
+              <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5 lg:gap-6">
+                {[2, 3, 4, 5, 6].map((n) => (
+                  <div key={n} className="relative aspect-[3/4] overflow-hidden bg-stone/10">
+                    <Image
+                      src={`/images/a-casa/espaco-${n}.webp`}
+                      alt={`Clínicas Lu Make Up · ambiente ${n}`}
+                      fill
+                      sizes="(min-width:1024px) 220px, 50vw"
+                      className="object-cover"
+                    />
+                    <SizeTag size="900 × 1200 px" />
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </section>
