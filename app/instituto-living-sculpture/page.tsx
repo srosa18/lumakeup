@@ -64,6 +64,9 @@ export default function InstitutoLivingSculpture() {
         </section>
       </div>
 
+      {/* respiro entre o hero e a origem (pedido do cliente: fotos não coladas) */}
+      <div aria-hidden className="h-12 bg-bone lg:h-20" />
+
       {/* A CAUSA E A ORIGEM */}
       <div data-comment-id="instituto.origem" data-comment-label="Instituto Living Sculpture · Origem">
         <section aria-labelledby="origem-heading" data-section-theme="light" className="overflow-hidden bg-bone">
@@ -195,7 +198,7 @@ export default function InstitutoLivingSculpture() {
             <h2 className="font-display text-[1.9rem] font-light leading-[1.15] text-text-on-bone lg:text-[2.4rem]">
               Conheça o Instituto
             </h2>
-            <p className="mx-auto mt-5 max-w-[48ch] text-sm leading-relaxed text-text-on-bone/75">
+            <p className="mx-auto mt-5 max-w-[48ch] text-center text-sm leading-relaxed text-text-on-bone/75">
               Cada caso é único e tratado com sigilo. Fale com a clínica para uma avaliação
               personalizada. Trabalhamos, quando necessário, em diálogo com a sua equipe
               médica. {/* TODO:CONFIRMAR fluxo de encaminhamento e parcerias. */}

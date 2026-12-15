@@ -25,7 +25,6 @@ const CELEBS: { slug: string; name: string }[] = [
   { slug: "patricia-abravanel", name: "Patricia Abravanel" },
   { slug: "flavia-alessandra", name: "Flávia Alessandra" },
   { slug: "izabel-goulart", name: "Izabel Goulart" },
-  { slug: "silvia-poppovic", name: "Silvia Poppovic" },
   { slug: "gilberto-gil", name: "Gilberto Gil e família" },
 ];
 
