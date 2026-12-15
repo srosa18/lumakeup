@@ -550,6 +550,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     },
   },
   "tintura-de-sobrancelhas": {
+    hideResults: true,
     title: "Tintura de Sobrancelhas em São Paulo | Lu Make Up",
     description:
       "Tintura de sobrancelhas: cor personalizada que intensifica e uniformiza o desenho, com naturalidade. Técnica da Lu Make Up, por avaliação.",
@@ -577,7 +578,6 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       card: "/images/servicos/tintura-de-sobrancelhas/card.webp",
       hero: "/images/servicos/tintura-de-sobrancelhas/hero.webp",
       diferenciais: "/images/servicos/tintura-de-sobrancelhas/diferenciais.webp",
-      results: ["/images/servicos/tintura-de-sobrancelhas/result-1.webp"],
     },
   },
   "hidratacao-labial": {
