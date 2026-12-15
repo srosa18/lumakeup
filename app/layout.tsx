@@ -86,18 +86,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        {/* QA widget (SR Studio) — comentários de revisão por seção.
-            Banco único multi-cliente (data-multi=1), projeto "lumakeup".
-            Preencher data-hide-on com o domínio final quando o site publicar. */}
-        <Script
-          src="https://srosa18.github.io/qa-widget/qa.js"
-          strategy="afterInteractive"
-          data-supabase-url="https://kddvtnuhdlsxohhpvqjv.supabase.co"
-          data-supabase-key="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtkZHZ0bnVoZGxzeG9oaHB2cWp2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI0MTA5OTQsImV4cCI6MjA5Nzk4Njk5NH0.mF-F6akejAvjwsGS9QPclzgoowFLpt_IQ99kZe0J2kY"
-          data-project="lumakeup"
-          data-multi="1"
-          data-hide-on=""
-        />
+        {/* QA widget (SR Studio) — DESLIGADO para go-live (14/12/2026).
+            Era a ferramenta de revisão por seção (comentário + "testar imagem").
+            Para religar numa nova rodada de QA, restaurar o <Script src=".../qa-widget/qa.js">
+            com data-supabase-url/key, data-project="lumakeup", data-multi="1". */}
       </body>
     </html>
   );
